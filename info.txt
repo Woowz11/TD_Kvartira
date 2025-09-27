@@ -1,4 +1,6 @@
-name = Kvartira
+en_name = Kvartira
+ru_name = Квартира
+
 author = Woowz11
 description = 
 tags = 
